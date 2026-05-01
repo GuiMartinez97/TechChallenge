@@ -1,0 +1,19 @@
+@import "src/styles/main.scss";
+
+.header-container {
+  width: 100%;
+  height: 120px;
+  background-color: $header-grey;
+  display: flex;
+  justify-content: space-between;
+
+  .title {
+    padding: 10px;
+    padding-left: 10%;
+    font-size: 30px;
+
+    @media screen and (max-width: 500px) {
+      font-size: 25px;
+    }
+  }
+}

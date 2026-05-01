@@ -1,0 +1,45 @@
+@import "src/styles/main.scss";
+
+.symptom-library-selection-list-container {
+  position: relative;
+  border: 1px solid #ced4da;
+  border-radius: 0.25rem;
+  margin: 1rem 1rem;
+  padding-top: 0.5rem;
+  min-width: 20rem;
+
+  .symptom-library-selection-list-header {
+    position: absolute;
+    width: 100%;
+
+    hr {
+      margin-top: 0;
+      margin-bottom: 0;
+    }
+
+    .symptom-library-selection-list-header-main {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+
+      .selection-group-label {
+        font-weight: bold;
+        padding-left: 1rem;
+      }
+
+      .clear-button {
+        font-weight: bold;
+        padding-right: 1rem;
+        cursor: pointer;
+      }
+    }
+
+    .division-line {
+      margin: 0 1rem 1rem;
+    }
+  }
+  .actual-selection-list {
+    max-height: 25rem;
+    margin-top: 2rem;
+  }
+}

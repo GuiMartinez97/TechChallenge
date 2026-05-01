@@ -1,0 +1,24 @@
+<div class="search-container">
+  <div>
+    <symptom-library-selection-list
+      [selectionList]="symptomsToBeListed"
+      [parentFormGroup]="searchFormGroup"
+      childFormControlName="symptoms"
+      label="Symptoms"
+      (selectionChange)="updateTable()"
+    ></symptom-library-selection-list>
+  </div>
+  <div>
+    <symptom-library-table
+      [headers]="headers"
+      [contents]="diseasesToBeListed"
+      [contentProp]="contentsProp"
+    ></symptom-library-table>
+  </div>
+</div>
+
+<div class="error-container" *ngIf="showError">
+  <div class="alert alert-danger" role="alert">
+    {{ errorLabel }}
+  </div>
+</div>

@@ -1,0 +1,120 @@
+############################################
+# OS / General
+############################################
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.swo
+
+############################################
+# Node / Angular
+############################################
+node_modules/
+dist/
+tmp/
+out-tsc/
+coverage/
+.nyc_output/
+
+# Angular environment files (optional)
+src/environments/*.local.ts
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Package manager files
+.pnpm-store/
+.npm/
+.yarn/
+.yarn-cache/
+.yarnrc.yml
+
+############################################
+# Angular specific
+############################################
+.angular/
+.cache/
+.eslintcache
+
+############################################
+# .NET / Visual Studio
+############################################
+bin/
+obj/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VSCode
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+############################################
+# .NET Core
+############################################
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+############################################
+# ASP.NET Scaffolding
+############################################
+ScaffoldingReadMe.txt
+
+############################################
+# NuGet
+############################################
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+# Keep NuGet config
+!nuget.config
+
+############################################
+# Logs & runtime
+############################################
+logs/
+*.log
+
+############################################
+# Environment / secrets
+############################################
+.env
+.env.*
+!.env.example
+
+############################################
+# Build outputs
+############################################
+publish/
+*.publishproj
+
+############################################
+# Testing
+############################################
+TestResults/
+*.coverage
+*.trx
+
+############################################
+# Docker (if applicable)
+############################################
+docker-compose.override.yml
+
+############################################
+# Misc
+############################################
+*.bak
+*.orig
+*.rej

@@ -1,0 +1,7 @@
+<div class="sidebar-options-container">
+  <div class="option" *ngFor="let option of options">
+    <div class="title" (click)="selectRedirect(option, $event)">
+      {{ option.name }}
+    </div>
+  </div>
+</div>

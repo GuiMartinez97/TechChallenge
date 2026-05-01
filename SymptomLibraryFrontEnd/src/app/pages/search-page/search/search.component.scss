@@ -1,0 +1,8 @@
+.search-container {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  .error-container {
+    padding: 1rem;
+  }
+}

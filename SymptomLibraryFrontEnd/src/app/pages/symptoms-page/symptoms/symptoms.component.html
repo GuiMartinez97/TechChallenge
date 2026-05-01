@@ -1,0 +1,27 @@
+<div class="symptoms-container">
+  <div class="symptoms-name-input">
+    <symptom-library-input
+      label="Name"
+      placeHolder="name"
+      [parentFormGroup]="newSymptomFormGroup"
+      childFormControlName="name"
+      [wasSubmitted]="wasSubmitted"
+    ></symptom-library-input>
+  </div>
+  <div>
+    <button
+      type="button"
+      class="btn btn-primary"
+      (click)="save()"
+      *ngIf="!showLoading"
+    >
+      Save
+    </button>
+    <symptom-library-loading *ngIf="showLoading"></symptom-library-loading>
+  </div>
+  <div class="error-container" *ngIf="showError">
+    <div class="alert alert-danger" role="alert">
+      {{ errorLabel }}
+    </div>
+  </div>
+</div>

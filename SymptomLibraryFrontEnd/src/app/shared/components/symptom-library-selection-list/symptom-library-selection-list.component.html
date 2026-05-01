@@ -1,0 +1,20 @@
+<div class="symptom-library-selection-list-container">
+  <div class="symptom-library-selection-list-header">
+    <div class="symptom-library-selection-list-header-main">
+      <label class="selection-group-label">{{ label }}</label>
+    </div>
+  </div>
+  <div class="actual-selection-list" [formGroup]="parentFormGroup">
+    <mat-selection-list
+      (selectionChange)="componentSelectionChange()"
+      [formControlName]="childFormControlName"
+    >
+      <mat-list-option
+        *ngFor="let singleOption of selectionList"
+        [value]="singleOption.name"
+      >
+        {{ singleOption.name }}
+      </mat-list-option>
+    </mat-selection-list>
+  </div>
+</div>

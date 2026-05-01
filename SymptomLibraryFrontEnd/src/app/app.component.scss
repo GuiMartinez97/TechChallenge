@@ -1,0 +1,9 @@
+@import "src/styles/main.scss";
+
+.app-container {
+  .content {
+    width: calc(100% - $sidebar-width);
+    height: 100%;
+    margin-left: $sidebar-width;
+  }
+}

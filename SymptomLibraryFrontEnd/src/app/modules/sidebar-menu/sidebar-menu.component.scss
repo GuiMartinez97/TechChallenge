@@ -1,0 +1,29 @@
+@import "src/styles/main.scss";
+
+.sidebar {
+  background: $symptom-library-blue;
+  color: white;
+  height: 100%;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  overflow-x: hidden;
+  padding-top: 10px;
+  width: $sidebar-width;
+  display: flex;
+  flex-direction: column;
+  transition: 0.5s;
+  cursor: pointer;
+
+  .icon {
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+  }
+}
+
+.expanded-sidebar {
+  transition: 0.5s;
+  width: 250px;
+}

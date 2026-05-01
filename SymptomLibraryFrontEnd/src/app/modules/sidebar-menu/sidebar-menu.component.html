@@ -1,0 +1,8 @@
+<div class="sidebar right-box-shadow" (click)="sidebarClicked()">
+  <compressed-sidebar-content
+    *ngIf="!isSidebarExpanded"
+  ></compressed-sidebar-content>
+  <expanded-sidebar-content
+    *ngIf="isSidebarExpanded"
+  ></expanded-sidebar-content>
+</div>

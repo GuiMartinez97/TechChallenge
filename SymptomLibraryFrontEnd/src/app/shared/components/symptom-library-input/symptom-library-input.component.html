@@ -1,0 +1,22 @@
+<div class="form-group" [formGroup]="parentFormGroup">
+  <label for="username">{{ label }}</label>
+  <input
+    [maxlength]="maxlength"
+    [formControlName]="childFormControlName"
+    [placeholder]="placeHolder"
+    [type]="type"
+    class="form-control"
+    [class.border-danger]="
+      (parentFormGroup.get(childFormControlName)?.touched || wasSubmitted) &&
+      parentFormGroup.get(childFormControlName)?.invalid
+    "
+  />
+  <div
+    *ngIf="
+      (parentFormGroup.get(childFormControlName)?.touched || wasSubmitted) &&
+      parentFormGroup.get(childFormControlName)?.invalid
+    "
+  >
+    <small class="text-danger">* Required field.</small>
+  </div>
+</div>
